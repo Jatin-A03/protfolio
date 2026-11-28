@@ -1,18 +1,27 @@
 {
-  "updatedAt": "2026-11-28T08:23:37.056Z",
+  "updatedAt": "2026-11-28T20:31:22.413Z",
   "handle": "A_Jatin",
-  "rating": null,
-  "maxRating": null,
-  "rank": null,
-  "maxRank": null,
-  "contestsGiven": 0,
-  "problemsSolved": 41,
-  "acceptedSubmissions": 42,
-  "acceptanceRate": 60.87,
-  "bestContestRank": null,
-  "averageContestRank": null,
-  "ratingChange": 0,
-  "ratingHistory": [],
+  "rating": 394,
+  "maxRating": 394,
+  "rank": "newbie",
+  "maxRank": "newbie",
+  "contestsGiven": 1,
+  "problemsSolved": 45,
+  "acceptedSubmissions": 46,
+  "acceptanceRate": 63.89,
+  "bestContestRank": 7781,
+  "averageContestRank": 7781,
+  "ratingChange": 394,
+  "ratingHistory": [
+    {
+      "contestName": "Codeforces Round 1138 (Div. 3)",
+      "rank": 7781,
+      "oldRating": 0,
+      "newRating": 394,
+      "ratingChange": 394,
+      "timestamp": 1795798200
+    }
+  ],
   "solvedByRating": {
     "800": 30,
     "900": 11
@@ -20,19 +29,19 @@
   "topTags": [
     {
       "name": "math",
-      "solved": 22
+      "solved": 23
     },
     {
       "name": "greedy",
-      "solved": 15
+      "solved": 16
     },
     {
       "name": "constructive algorithms",
-      "solved": 10
+      "solved": 11
     },
     {
       "name": "implementation",
-      "solved": 10
+      "solved": 11
     },
     {
       "name": "brute force",
@@ -43,24 +52,24 @@
       "solved": 5
     },
     {
+      "name": "sortings",
+      "solved": 4
+    },
+    {
       "name": "games",
-      "solved": 3
+      "solved": 4
     },
     {
       "name": "strings",
-      "solved": 3
+      "solved": 4
     },
     {
-      "name": "sortings",
-      "solved": 3
-    },
-    {
-      "name": "data structures",
+      "name": "dp",
       "solved": 2
     }
   ],
-  "activeDays": 14,
-  "currentStreak": 1,
+  "activeDays": 15,
+  "currentStreak": 2,
   "longestStreak": 4,
   "profileUrl": "https://codeforces.com/profile/A_Jatin"
 }
