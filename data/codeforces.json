@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:06:57.640Z",
+  "updatedAt": "2026-12-02T11:16:13.486Z",
   "handle": "A_Jatin",
   "rating": 394,
   "maxRating": 394,
@@ -34,7 +34,7 @@
     },
     {
       "name": "greedy",
-      "solved": 16
+      "solved": 17
     },
     {
       "name": "constructive algorithms",
