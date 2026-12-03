@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-02T10:50:19.214Z",
+  "updatedAt": "2026-12-03T15:02:33.613Z",
   "username": "A_Jatin",
-  "ranking": 398083,
+  "ranking": 396498,
   "contestsGiven": 25,
   "highestRating": 1454.1890049101983,
-  "totalSolved": 360,
+  "totalSolved": 361,
   "difficulty": {
     "easy": 201,
-    "medium": 152,
+    "medium": 153,
     "hard": 7
   },
   "topics": [
     {
       "name": "Array",
-      "solved": 190
+      "solved": 191
     },
     {
       "name": "String",
-      "solved": 79
+      "solved": 80
     },
     {
       "name": "Math",
@@ -25,7 +25,7 @@
     },
     {
       "name": "Hash Table",
-      "solved": 58
+      "solved": 59
     },
     {
       "name": "Two Pointers",
